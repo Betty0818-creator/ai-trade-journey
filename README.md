@@ -61,5 +61,7 @@
 ## 当前进度
 
 - [x] Git 全局身份配置完成
-- [ ] GitHub 账号注册 + 创建仓库 `ai-trade-journey`
-- [ ] 本地仓库首次提交推送到 GitHub
+- [x] 本地仓库初始化 + 首次提交（`1c07d62`，分支 main）
+- [ ] GitHub 账号注册 + 创建仓库 `ai-trade-journey`（触发限流，待重试）
+- [ ] 本地仓库推送到 GitHub
+- [ ] Day 2 / 4 / 5 / 6 学习材料已备好（`notes/`、`prompts/`），待填写「动手区」并提交
